@@ -2,7 +2,7 @@
 
 Google Sheets–bound Apps Script for **issue tracking**, **pod weekly task logging**, **completed-task details**, and **read-only dashboards** (executive issues view, weekly summary, pod leaderboard).
 
-**Version:** 3.0  
+**Version:** 1.0  
 **Maintainer:** Saad Aslam
 
 ---
@@ -120,7 +120,3 @@ Other text will not match validation and may not appear correctly in dashboard c
 - After changing `dashboard.gs` in the Apps Script editor, copy changes back to this repo for version control.
 
 ---
-
-## License
-
-Specify your organization’s license here if applicable.
